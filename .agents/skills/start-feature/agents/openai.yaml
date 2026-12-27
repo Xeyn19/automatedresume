@@ -1,0 +1,6 @@
+interface:
+  display_name: "Start Feature"
+  short_description: "Create a task-named branch from main without codex"
+  default_prompt: "Use $start-feature to create a branch from main for the feature described in my prompt."
+policy:
+  allow_implicit_invocation: false
